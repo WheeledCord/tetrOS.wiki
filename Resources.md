@@ -1,0 +1,1 @@
+ASCII hexes: https://kb.parallels.com/Attachments/kcs-27659/ASCII-Dec-Oct-Hex.pdf
